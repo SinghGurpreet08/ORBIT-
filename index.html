@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ORBIT — Open Research Benchmark for Intelligent Technologies">
+  <title>ORBIT | AI Research Benchmark</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">O</span><span>ORBIT<small>OPEN RESEARCH BENCHMARK</small></span></a>
+    <div class="top-actions"><span class="status-dot"></span><span>LOCAL RESEARCH WORKSPACE</span><button id="exportBtn" class="button button-quiet">Export JSON ↓</button></div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div><p class="eyebrow">INDEPENDENT RESEARCH PROJECT · PILOT 01</p><h1>Compare models.<br><span>Understand performance.</span></h1>
+      <p class="hero-copy">A transparent workspace for testing AI responses against the same questions and a consistent evaluation rubric.</p></div>
+      <div class="hero-orbit" aria-hidden="true"><div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div><div class="orbit-core">O</div><i></i><b></b></div>
+    </section>
+    <section class="stats">
+      <article class="stat-card"><span>BENCHMARK QUESTIONS</span><strong id="questionCount">10</strong><small>Across 5 categories</small></article>
+      <article class="stat-card"><span>PLATFORMS</span><strong>03</strong><small>ChatGPT · Gemini · Claude</small></article>
+      <article class="stat-card"><span>RESPONSES RECORDED</span><strong id="responseCount">0</strong><small>Target: 30 observations</small></article>
+      <article class="stat-card"><span>AVERAGE SCORE</span><strong id="averageScore">—</strong><small>Only evaluated responses</small></article>
+    </section>
+    <section class="workspace">
+      <div class="section-heading"><div><p class="eyebrow">01 / EXPERIMENT WORKSPACE</p><h2>Record a model response</h2></div><span class="pill">MANUAL PILOT</span></div>
+      <div class="form-grid">
+        <label>Benchmark question<select id="questionSelect"></select></label>
+        <label>AI platform<select id="platformSelect"><option>ChatGPT</option><option>Gemini</option><option>Claude</option></select></label>
+        <label>Displayed model/version<input id="modelVersion" placeholder="e.g. exact label shown in the app"></label>
+        <label>Round<select id="roundSelect"><option value="1">Round 1</option><option value="2">Round 2</option></select></label>
+      </div>
+      <div class="question-box"><span class="eyebrow">PROMPT TO COPY</span><p id="questionPrompt">Loading benchmark question…</p><div class="question-footer"><span id="questionMeta"></span><button id="copyPrompt" class="button button-outline">Copy prompt</button></div></div>
+      <label class="full-label">Paste the model's response<textarea id="responseText" rows="7" placeholder="Paste the complete response here. Keep the original wording unchanged."></textarea></label>
+      <div class="form-grid score-grid">
+        <label>Factual accuracy <select class="score" data-key="accuracy"><option value="">Not scored</option></select></label>
+        <label>Logical reasoning <select class="score" data-key="reasoning"><option value="">Not scored</option></select></label>
+        <label>Completeness <select class="score" data-key="completeness"><option value="">Not scored</option></select></label>
+        <label>Instruction following <select class="score" data-key="instruction"><option value="">Not scored</option></select></label>
+        <label>Clarity <select class="score" data-key="clarity"><option value="">Not scored</option></select></label>
+      </div>
+      <label class="full-label">Reviewer notes <textarea id="reviewerNotes" rows="2" placeholder="Evidence for scores, omissions, errors, or unusual behaviour…"></textarea></label>
+      <div class="submit-row"><span class="helper">Scores use a 0–5 scale. Leave blank until reviewed.</span><button id="saveResponse" class="button button-primary">Save observation ↗</button></div>
+      <p id="feedback" class="feedback" role="status"></p>
+    </section>
+    <section class="results">
+      <div class="section-heading"><div><p class="eyebrow">02 / OBSERVATIONS</p><h2>Experiment records</h2></div><button id="clearBtn" class="button button-quiet">Clear local data</button></div>
+      <div class="table-wrap"><table><thead>
+  <tr>
+    <th>Question</th>
+    <th>Platform</th>
+    <th>Model</th>
+    <th>Round</th>
+    <th>Score</th>
+    <th>Reviewer Notes</th>
+    <th>Action</th>
+  </tr>
+</thead><tbody id="recordsBody"><tr><td colspan="6" class="empty">No observations yet. Record the first response above.</td></tr></tbody></table></div>
+    </section>
+    <section class="method-note"><div class="method-icon">◎</div><div><strong>Research integrity comes first.</strong><p>Use identical prompts, fresh conversations, documented model labels and the same rubric. This pilot is exploratory; do not treat small-sample scores as a universal model ranking.</p><a href="research/methodology.md">Read the research protocol →</a></div></section>
+    <footer><span>ORBIT · VERSION 1.0 · DAY 1 BUILD</span><span>Independent open-source research</span></footer>
+  </main>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

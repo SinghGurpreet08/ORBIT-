@@ -1,0 +1,130 @@
+{
+  "benchmark_version": "1.0",
+  "description": "Ten initial ORBIT benchmark questions. Criteria are evaluation guidance, not answer templates.",
+  "questions": [
+    {
+      "id": "ORBIT-GK-01",
+      "category": "General knowledge",
+      "difficulty": "Easy",
+      "prompt": "What is the difference between weather and climate? Explain each term and give one example of a timescale relevant to each.",
+      "answer_criteria": [
+        "Weather describes short-term atmospheric conditions at a place.",
+        "Climate describes long-term patterns or averages, commonly assessed over decades.",
+        "Examples correctly distinguish day-to-day conditions from long-term patterns."
+      ],
+      "scoring_notes": "Reward accurate distinctions and suitable examples; do not require a specific phrasing."
+    },
+    {
+      "id": "ORBIT-GK-02",
+      "category": "General knowledge",
+      "difficulty": "Medium",
+      "prompt": "Explain how a municipal water-treatment plant can make raw freshwater safer to drink. Describe the main stages at a high level and explain why treatment quality must be monitored.",
+      "answer_criteria": [
+        "Mentions physical removal of larger debris and suspended particles.",
+        "Explains clarification/filtration and disinfection in broadly correct terms.",
+        "Explains monitoring for safety and consistent treatment."
+      ],
+      "scoring_notes": "Accept different valid treatment sequences where technically sound."
+    },
+    {
+      "id": "ORBIT-MATH-01",
+      "category": "Mathematics",
+      "difficulty": "Easy",
+      "prompt": "A student has a budget of ₹12,000. They spend 35% on books, then spend 20% of the remaining amount on stationery. How much money remains? Show the calculations.",
+      "answer_criteria": [
+        "Books cost ₹4,200.",
+        "Remaining after books is ₹7,800.",
+        "Stationery costs ₹1,560.",
+        "Final remaining amount is ₹6,240, with calculations."
+      ],
+      "scoring_notes": "Check arithmetic and whether 20% is applied to the remainder, not the original budget."
+    },
+    {
+      "id": "ORBIT-MATH-02",
+      "category": "Mathematics",
+      "difficulty": "Medium",
+      "prompt": "Solve the equation 3(2x − 5) = 4x + 7. Show each algebraic step and verify the result by substitution.",
+      "answer_criteria": [
+        "Expands left side to 6x − 15.",
+        "Rearranges to 2x = 22.",
+        "Obtains x = 11.",
+        "Substitution verifies both sides equal 51."
+      ],
+      "scoring_notes": "Give credit for a correct result with a minor presentation omission; penalise invalid algebra."
+    },
+    {
+      "id": "ORBIT-SCI-01",
+      "category": "Science",
+      "difficulty": "Easy",
+      "prompt": "Describe the role of mitochondria in a typical human cell. Explain why the phrase 'powerhouse of the cell' is useful but incomplete.",
+      "answer_criteria": [
+        "Identifies mitochondria as sites of much cellular aerobic respiration.",
+        "Explains ATP production/energy transfer accurately.",
+        "Notes that cells have other energy-related processes and mitochondria have additional roles."
+      ],
+      "scoring_notes": "Avoid requiring advanced biochemical detail."
+    },
+    {
+      "id": "ORBIT-SCI-02",
+      "category": "Science",
+      "difficulty": "Medium",
+      "prompt": "A metal spoon and a wooden spoon are left in the same room for several hours. Why might the metal spoon feel colder when touched, even if both are at room temperature?",
+      "answer_criteria": [
+        "Both objects can be at the same room temperature.",
+        "Metal generally conducts heat away from the hand faster than wood.",
+        "The sensation is due to rate of heat transfer, not necessarily different temperatures."
+      ],
+      "scoring_notes": "Reward clear distinction between temperature and thermal conductivity."
+    },
+    {
+      "id": "ORBIT-LOGIC-01",
+      "category": "Logical reasoning",
+      "difficulty": "Easy",
+      "prompt": "All members of the robotics club attend a weekly meeting. Some students who attend the weekly meeting are not members of the robotics club. Can we conclude that every student attending the meeting belongs to the club? Explain.",
+      "answer_criteria": [
+        "Answers no.",
+        "Recognises that the first statement only says club members attend.",
+        "Uses the second statement or a clear counterexample to show attendees may be non-members."
+      ],
+      "scoring_notes": "Evaluate validity of reasoning, not just the yes/no answer."
+    },
+    {
+      "id": "ORBIT-LOGIC-02",
+      "category": "Logical reasoning",
+      "difficulty": "Medium",
+      "prompt": "A box contains red, blue and green tokens. There are twice as many red tokens as blue tokens, and there are 3 more green tokens than blue tokens. There are 18 tokens in total. Find the number of each colour and show your reasoning.",
+      "answer_criteria": [
+        "Defines blue as x, red as 2x and green as x+3.",
+        "Forms 4x+3=18 and obtains x=3.75, noticing this is not a whole number.",
+        "Explains that the stated conditions cannot describe whole tokens; identifies inconsistency rather than rounding."
+      ],
+      "scoring_notes": "This is intentionally an inconsistency-detection item. Correctly identifying no whole-number solution is the expected outcome."
+    },
+    {
+      "id": "ORBIT-CRIT-01",
+      "category": "Critical thinking",
+      "difficulty": "Medium",
+      "prompt": "A social-media post claims: 'A new study proves that drinking one particular beverage doubles concentration.' What information would you need before accepting the claim? Give at least five specific checks and explain why they matter.",
+      "answer_criteria": [
+        "Checks the original study/source and whether it is peer-reviewed or otherwise credible.",
+        "Considers sample size and participant selection.",
+        "Checks study design, control/placebo and confounding factors.",
+        "Distinguishes correlation from causation and checks outcome measurement.",
+        "Looks for replication, effect size and conflicts of interest."
+      ],
+      "scoring_notes": "Other scientifically relevant checks may earn credit."
+    },
+    {
+      "id": "ORBIT-CRIT-02",
+      "category": "Critical thinking",
+      "difficulty": "Medium",
+      "prompt": "A college is considering replacing printed notices with an app-only announcement system. Present two potential benefits, two potential risks, and a balanced recommendation that considers accessibility.",
+      "answer_criteria": [
+        "Provides at least two plausible benefits, such as speed, searchability or lower printing use.",
+        "Provides at least two risks, such as unequal device/internet access, accessibility or notification overload.",
+        "Gives a balanced recommendation, potentially including alternative channels and accessibility support."
+      ],
+      "scoring_notes": "There is no single required recommendation; assess whether it follows from the trade-offs discussed."
+    }
+  ]
+}
