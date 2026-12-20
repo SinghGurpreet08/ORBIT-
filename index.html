@@ -26,12 +26,56 @@
     </section>
     <section class="workspace">
       <div class="section-heading"><div><p class="eyebrow">01 / EXPERIMENT WORKSPACE</p><h2>Record a model response</h2></div><span class="pill">MANUAL PILOT</span></div>
-      <div class="form-grid">
-        <label>Benchmark question<select id="questionSelect"></select></label>
-        <label>AI platform<select id="platformSelect"><option>ChatGPT</option><option>Gemini</option><option>Claude</option></select></label>
-        <label>Displayed model/version<input id="modelVersion" placeholder="e.g. exact label shown in the app"></label>
-        <label>Round<select id="roundSelect"><option value="1">Round 1</option><option value="2">Round 2</option></select></label>
-      </div>
+     
+<div class="form-grid">
+  <label>
+    Benchmark question
+    <select id="questionSelect"></select>
+  </label>
+
+  <label>
+    AI platform
+    <select id="platformSelect">
+      <option>ChatGPT</option>
+      <option>Gemini</option>
+      <option>Claude</option>
+    </select>
+  </label>
+
+  <label>
+    Displayed model/version
+    <input id="modelVersion"
+      placeholder="e.g. exact label shown in the app">
+  </label>
+
+  <label>
+    Round
+    <select id="roundSelect">
+      <option value="1">Round 1</option>
+      <option value="2">Round 2</option>
+    </select>
+  </label>
+</div>
+
+<div class="random-controls">
+  <button id="randomQuestionBtn"
+    class="button button-outline">
+    🎲 Random Question
+  </button>
+
+  <button id="shuffleAllBtn"
+    class="button button-outline">
+    🔀 Randomize All
+  </button>
+</div>
+
+<div class="random-history">
+  <strong>RANDOMIZATION HISTORY</strong>
+  <div id="randomHistory" aria-live="polite">
+    <span class="helper">No randomization activity yet.</span>
+  </div>
+</div>
+
       <div class="question-box"><span class="eyebrow">PROMPT TO COPY</span><p id="questionPrompt">Loading benchmark question…</p><div class="question-footer"><span id="questionMeta"></span><button id="copyPrompt" class="button button-outline">Copy prompt</button></div></div>
       <label class="full-label">Paste the model's response<textarea id="responseText" rows="7" placeholder="Paste the complete response here. Keep the original wording unchanged."></textarea></label>
       <div class="form-grid score-grid">
@@ -57,7 +101,7 @@
     <th>Reviewer Notes</th>
     <th>Action</th>
   </tr>
-</thead><tbody id="recordsBody"><tr><td colspan="6" class="empty">No observations yet. Record the first response above.</td></tr></tbody></table></div>
+</thead><tbody id="recordsBody"><tr><td colspan="7" class="empty">No observations yet. Record the first response above.</td></tr></tbody></table></div>
     </section>
     <section class="method-note"><div class="method-icon">◎</div><div><strong>Research integrity comes first.</strong><p>Use identical prompts, fresh conversations, documented model labels and the same rubric. This pilot is exploratory; do not treat small-sample scores as a universal model ranking.</p><a href="research/methodology.md">Read the research protocol →</a></div></section>
     <footer><span>ORBIT · VERSION 1.0 · DAY 1 BUILD</span><span>Independent open-source research</span></footer>
